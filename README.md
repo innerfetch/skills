@@ -1,3 +1,5 @@
+![Innerfetch API](https://innerfetch.com/og.jpg)
+
 # Innerfetch Agent Skills
 
 Official agent skill for **[Innerfetch](https://innerfetch.com)** — look up B2B company details, customers, partner platforms, vendors, competitors, similar companies, people, public profiles, and work emails via REST or MCP.
